@@ -5,8 +5,8 @@
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 A production-ready **.NET 9 Web API** starter built on **Clean Architecture** with CQRS,
-a generic repository, JWT auth with permissions, soft delete, auditing, and a built-in
-**code scaffolder**. Clone it and start building features — the plumbing is done.
+a generic repository, JWT auth with permissions, soft delete, auditing, and Redis caching.
+Clone it and start building features — the plumbing is done.
 
 ---
 
@@ -48,8 +48,6 @@ implementations. Business logic never depends on frameworks.
 - **Localization** (az / en / ru) via JSON resources
 - **Swagger** grouped by area
 - **Unit tests** — xUnit + NSubstitute
-- 🛠️ **Code Scaffolder** (`tools/CleanArchitecture.Scaffolder`) — generate a full
-  feature slice (command/query/handler/DTO) from the terminal
 
 ## 📂 Project Structure
 
@@ -58,7 +56,6 @@ CleanArchitecture.Domain/          Entities, enums, domain events
 CleanArchitecture.Application/      CQRS handlers, validators, DTOs, abstractions
 CleanArchitecture.Infrastructure/   EF Core, repositories, auth, services, migrations
 CleanArchitecture.Api/              Controllers, middleware, filters, composition root
-tools/CleanArchitecture.Scaffolder/ Feature code generator
 tests/CleanArchitecture.UnitTests/  xUnit + NSubstitute unit tests
 ```
 
