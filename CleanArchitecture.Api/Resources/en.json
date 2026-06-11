@@ -1,0 +1,18 @@
+﻿{
+  "General.InternalServerError": "An unexpected error occurred. Please try again later.",
+  "General.Ok": "Success",
+  "General.Created": "Created successfully",
+  "General.BadRequest": "Bad request",
+  "General.NotFound": "Resource not found",
+  "General.Unauthorized": "Authentication required",
+  "General.Forbidden": "Access denied",
+
+  "Auth.InvalidCredentials": "Invalid login credentials.",
+  "Auth.InvalidRefreshToken": "Invalid refresh token.",
+  "Auth.LoginLinkSent": "Login link has been sent.",
+  "Auth.LoginSuccessful": "Logged in successfully.",
+
+  "Users.UserCreated": "User created successfully.",
+  "Users.UserAlreadyExists": "User with this email already exists.",
+  "Users.UserNotFound": "User not found."
+}

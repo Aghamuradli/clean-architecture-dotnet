@@ -1,0 +1,18 @@
+﻿{
+  "General.InternalServerError": "Произошла непредвиденная ошибка. Пожалуйста, попробуйте позже.",
+  "General.Ok": "Успешно",
+  "General.Created": "Успешно создано",
+  "General.BadRequest": "Неверный запрос",
+  "General.NotFound": "Ресурс не найден",
+  "General.Unauthorized": "Требуется авторизация",
+  "General.Forbidden": "Доступ запрещён",
+
+  "Auth.InvalidCredentials": "Неверные учетные данные.",
+  "Auth.InvalidRefreshToken": "Недействительный refresh token.",
+  "Auth.LoginLinkSent": "Ссылка для входа отправлена.",
+  "Auth.LoginSuccessful": "Вы успешно вошли в систему.",
+
+  "Users.UserCreated": "Пользователь успешно создан.",
+  "Users.UserAlreadyExists": "Пользователь с таким email уже существует.",
+  "Users.UserNotFound": "Пользователь не найден."
+}

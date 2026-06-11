@@ -1,0 +1,33 @@
+# ---- .NET build output ----
+bin/
+obj/
+out/
+publish/
+*.dll
+*.pdb
+
+# ---- IDE ----
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# ---- Local secrets (NEVER commit) ----
+appsettings.*.local.json
+secrets.json
+*.pfx
+*.key
+.env
+.env.*
+!.env.example
+wwwroot/Keys/
+
+# ---- Logs / temp ----
+*.log
+logs/
+[Tt]emp/
+
+# ---- OS ----
+Thumbs.db
+.DS_Store

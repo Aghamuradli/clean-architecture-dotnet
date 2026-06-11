@@ -1,0 +1,18 @@
+﻿{
+  "General.InternalServerError": "Gözlənilməz xəta baş verdi. Zəhmət olmasa daha sonra yenidən cəhd edin.",
+  "General.Ok": "Uğurlu",
+  "General.Created": "Uğurla yaradıldı",
+  "General.BadRequest": "Sorğu düzgün deyil",
+  "General.NotFound": "Məlumat tapılmadı",
+  "General.Unauthorized": "Giriş tələb olunur",
+  "General.Forbidden": "Giriş qadağandır",
+
+  "Auth.InvalidCredentials": "Daxil edilən məlumatlar yanlışdır.",
+  "Auth.InvalidRefreshToken": "Refresh token etibarsızdır.",
+  "Auth.LoginLinkSent": "Giriş linki göndərildi.",
+  "Auth.LoginSuccessful": "Uğurla daxil oldunuz.",
+
+  "Users.UserCreated": "İstifadəçi uğurla yaradıldı.",
+  "Users.UserAlreadyExists": "Bu email ilə istifadəçi artıq mövcuddur.",
+  "Users.UserNotFound": "İstifadəçi tapılmadı."
+}
